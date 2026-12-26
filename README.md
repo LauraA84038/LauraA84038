@@ -1,16 +1,16 @@
-## Hi there 👋
+# Good morning, I'm LauraA84038 📷
 
-<!--
-**LauraA84038/LauraA84038** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who is never far from rock climbing
 
-Here are some ideas to get you started:
+> Yo! Backend developer · speaks Croatian 🔥 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+TypeScript, React & Node.js, Zig, Julia, C, TypeScript & Next.js, Python, Kotlin & Android.
+
+**What are you working on right now?**
+Exploring clean code; Learning TypeScript and Ruby; Building a tiny web service.
+
+**What do you do?**
+I'm a DevOps engineer. Keep it simple. Based in London, United Kingdom.
+
+_Thanks for reading — feel free to look around._
